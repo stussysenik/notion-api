@@ -1,29 +1,36 @@
 {
-  "name": "notion-mymind-importer",
-  "version": "0.1.0",
-  "type": "module",
-  "main": "src/cli.ts",
-  "bin": {
-    "notion-import": "./dist/cli.js"
-  },
-  "scripts": {
-    "build": "tsc",
-    "dev": "tsx src/cli.ts",
-    "start": "node dist/cli.js",
-    "typecheck": "tsc --noEmit"
-  },
-  "dependencies": {
-    "@notionhq/client": "latest",
-    "commander": "^13.0.0",
-    "dotenv": "^16.4.0",
-    "p-limit": "^6.0.0",
-    "mime-types": "^2.1.35",
-    "yaml": "^2.4.0"
-  },
-  "devDependencies": {
-    "typescript": "^5.7.0",
-    "tsx": "^4.19.0",
-    "@types/node": "^22.0.0",
-    "@types/mime-types": "^2.1.4"
-  }
+        "name": "notion-mymind-importer",
+        "version": "0.0.0-development",
+        "type": "module",
+        "main": "src/cli.ts",
+        "bin": {
+                "notion-import": "./dist/cli.js"
+        },
+        "scripts": {
+                "build": "tsc",
+                "dev": "tsx src/cli.ts",
+                "start": "node dist/cli.js",
+                "typecheck": "tsc --noEmit",
+                "prepare": "husky"
+        },
+        "dependencies": {
+                "@notionhq/client": "latest",
+                "commander": "^13.0.0",
+                "dotenv": "^16.4.0",
+                "mime-types": "^2.1.35",
+                "p-limit": "^6.0.0",
+                "yaml": "^2.4.0"
+        },
+        "devDependencies": {
+                "@commitlint/cli": "^20.5.0",
+                "@commitlint/config-conventional": "^20.5.0",
+                "@semantic-release/changelog": "^6.0.3",
+                "@semantic-release/git": "^10.0.1",
+                "@types/mime-types": "^2.1.4",
+                "@types/node": "^22.0.0",
+                "husky": "^9.1.7",
+                "semantic-release": "^24.2.9",
+                "tsx": "^4.19.0",
+                "typescript": "^5.7.0"
+        }
 }
