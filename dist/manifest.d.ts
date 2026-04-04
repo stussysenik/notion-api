@@ -1,0 +1,10 @@
+import { ImportManifest, ManifestEntry, ImportReport } from "./types.js";
+export declare function createManifest(): ImportManifest;
+export declare function loadManifest(path: string): Promise<ImportManifest>;
+export declare function saveManifest(manifest: ImportManifest, path: string): Promise<void>;
+export declare function getOrCreateEntry(manifest: ImportManifest, sourceId: string): ManifestEntry;
+export declare function updateEntry(manifest: ImportManifest, sourceId: string, updates: Partial<ManifestEntry>): void;
+export declare function buildReport(manifest: ImportManifest): ImportReport;
+export declare function printReport(report: ImportReport): void;
+export declare function resolvePendingCount(manifest: ImportManifest): number;
+export declare function getExistingSourceIds(manifest: ImportManifest): Set<string>;
